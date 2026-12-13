@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0FA958" />
+  <meta name="description" content="Privacy Policy for DawaFinder | رادار الدواء — سياسة الخصوصية لتطبيق دوا فايندر" />
+  <title>Privacy Policy — DawaFinder | رادار الدواء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --brand-green: #0FA958;
+      --brand-green-dark: #0A7A40;
+      --brand-blue: #1E88E5;
+      --brand-blue-dark: #1565C0;
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --text: #0F172A;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, .04);
+      --shadow: 0 4px 16px rgba(15, 23, 42, .06);
+      --shadow-lg: 0 12px 40px rgba(15, 23, 42, .10);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --max-width: 1140px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+
+    body {
+      font-family: 'Cairo', 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.85;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body[dir="ltr"] { font-family: 'Inter', 'Cairo', system-ui, sans-serif; }
+
+    /* ============ HEADER ============ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--brand-green), var(--brand-blue));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: var(--shadow);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-title {
+      font-weight: 900;
+      font-size: 18px;
+      letter-spacing: -0.3px;
+    }
+
+    .brand-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 16px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text);
+      transition: all .2s ease;
+      font-family: inherit;
+    }
+
+    .lang-toggle:hover {
+      border-color: var(--brand-green);
+      color: var(--brand-green);
+      transform: translateY(-1px);
+    }
+
+    /* ============ HERO ============ */
+    .hero {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 64px 24px 40px;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      background: linear-gradient(135deg, rgba(15, 169, 88, .10), rgba(30, 136, 229, .10));
+      border: 1px solid rgba(15, 169, 88, .25);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brand-green-dark);
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 900;
+      letter-spacing: -1px;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, var(--brand-green-dark), var(--brand-blue-dark));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 17px;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 24px;
+      font-weight: 500;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .meta-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* ============ LAYOUT ============ */
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 24px 80px;
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    /* ============ SIDEBAR (TOC) ============ */
+    .toc {
+      position: sticky;
+      top: 96px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 20px;
+      box-shadow: var(--shadow);
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+    }
+
+    .toc h3 {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      counter-reset: item;
+    }
+
+    .toc ol li {
+      counter-increment: item;
+    }
+
+    .toc ol li a {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: all .15s ease;
+      line-height: 1.4;
+    }
+
+    .toc ol li a::before {
+      content: counter(item) ".";
+      font-weight: 800;
+      color: var(--brand-green);
+      flex-shrink: 0;
+      font-size: 12px;
+      min-width: 18px;
+    }
+
+    .toc ol li a:hover {
+      background: rgba(15, 169, 88, .08);
+      color: var(--brand-green-dark);
+    }
+
+    /* ============ CONTENT ============ */
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      min-width: 0;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 100px;
+    }
+
+    .card h2 {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      margin-bottom: 20px;
+      padding-bottom: 16px;
+      border-bottom: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      line-height: 1.3;
+    }
+
+    .card h2 .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--brand-green), var(--brand-blue));
+      color: white;
+      font-size: 15px;
+      font-weight: 900;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-top: 24px;
+      margin-bottom: 12px;
+      color: var(--brand-green-dark);
+      line-height: 1.4;
+    }
+
+    .card p {
+      color: var(--text);
+      margin-bottom: 12px;
+      font-size: 15.5px;
+    }
+
+    .card p:last-child { margin-bottom: 0; }
+
+    .card ul, .card ol {
+      padding-inline-start: 24px;
+      margin: 12px 0;
+      color: var(--text);
+      font-size: 15.5px;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card li::marker {
+      color: var(--brand-green);
+      font-weight: 700;
+    }
+
+    .card strong { font-weight: 800; color: var(--text); }
+
+    .card a {
+      color: var(--brand-blue-dark);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: rgba(30, 136, 229, .3);
+      text-underline-offset: 3px;
+      transition: all .15s;
+    }
+
+    .card a:hover {
+      text-decoration-color: var(--brand-blue);
+    }
+
+    /* ============ TABLES ============ */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 16px 0;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14.5px;
+      min-width: 500px;
+    }
+
+    thead {
+      background: linear-gradient(135deg, rgba(15, 169, 88, .08), rgba(30, 136, 229, .08));
+    }
+
+    th {
+      text-align: start;
+      padding: 14px 16px;
+      font-weight: 800;
+      color: var(--text);
+      font-size: 13.5px;
+      border-bottom: 2px solid var(--border);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--text);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    tbody tr:hover { background: rgba(15, 169, 88, .03); }
+
+    /* ============ CALLOUTS ============ */
+    .callout {
+      padding: 16px 20px;
+      border-radius: var(--radius-sm);
+      margin: 16px 0;
+      font-size: 15px;
+      border-inline-start: 4px solid;
+      line-height: 1.7;
+    }
+
+    .callout-info {
+      background: rgba(30, 136, 229, .08);
+      border-color: var(--brand-blue);
+      color: #0D47A1;
+    }
+
+    .callout-success {
+      background: rgba(15, 169, 88, .08);
+      border-color: var(--brand-green);
+      color: var(--brand-green-dark);
+    }
+
+    .callout-warning {
+      background: rgba(245, 158, 11, .10);
+      border-color: #F59E0B;
+      color: #92400E;
+    }
+
+    .callout strong { font-weight: 800; }
+
+    /* ============ CONTACT CARD ============ */
+    .contact-card {
+      background: linear-gradient(135deg, var(--brand-green), var(--brand-blue));
+      color: white;
+      padding: 40px 32px;
+      border-radius: var(--radius);
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .contact-card h2 {
+      color: white;
+      font-size: 26px;
+      font-weight: 900;
+      margin-bottom: 12px;
+      border: none;
+      padding: 0;
+      justify-content: center;
+      letter-spacing: -0.5px;
+    }
+
+    .contact-card p {
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 16px;
+      margin-bottom: 24px;
+      font-weight: 500;
+    }
+
+    .contact-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 24px;
+      background: white;
+      color: var(--brand-green-dark);
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 15px;
+      box-shadow: var(--shadow);
+      transition: all .2s;
+    }
+
+    .contact-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .contact-btn.outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .contact-btn.outline:hover {
+      background: rgba(255, 255, 255, .15);
+    }
+
+    /* ============ FOOTER ============ */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+      background: var(--surface);
+    }
+
+    .site-footer .brand-line {
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+
+    /* ============ LANGUAGE HANDLING ============ */
+    .lang-ar, .lang-en { display: none; }
+    html[lang="ar"] .lang-ar { display: block; }
+    html[lang="en"] .lang-en { display: block; }
+
+    .lang-ar-inline, .lang-en-inline { display: none; }
+    html[lang="ar"] .lang-ar-inline { display: inline; }
+    html[lang="en"] .lang-en-inline { display: inline; }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 900px) {
+      .container {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .toc {
+        position: static;
+        max-height: none;
+      }
+
+      .toc ol {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+        gap: 4px;
+      }
+
+      .card { padding: 24px 20px; }
+
+      .card h2 { font-size: 20px; }
+
+      .hero { padding: 40px 20px 32px; }
+
+      .contact-card { padding: 32px 24px; }
+
+      .contact-card h2 { font-size: 22px; }
+    }
+
+    @media (max-width: 480px) {
+      .header-inner { padding: 12px 16px; }
+      .brand-title { font-size: 16px; }
+      .brand-subtitle { font-size: 11px; }
+      .container { padding: 0 16px 60px; }
+      .card { padding: 20px 16px; border-radius: 12px; }
+      .card h2 { font-size: 18px; padding-bottom: 12px; }
+      .card h2 .num { width: 32px; height: 32px; font-size: 13px; }
+      .card h3 { font-size: 16px; }
+      .card p, .card ul, .card ol { font-size: 15px; }
+      table { font-size: 13.5px; }
+      th, td { padding: 10px 12px; }
+    }
+
+    /* ============ SCROLLBAR ============ */
+    .toc::-webkit-scrollbar { width: 6px; }
+    .toc::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 3px;
+    }
+    .toc::-webkit-scrollbar-thumb:hover {
+      background: var(--text-muted);
+    }
+
+    /* ============ PRINT ============ */
+    @media print {
+      .site-header, .toc, .lang-toggle, .contact-buttons { display: none !important; }
+      .container { display: block; padding: 0; }
+      .card { box-shadow: none; border: 1px solid #ccc; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="brand">
+        <div class="brand-icon">💊</div>
+        <div class="brand-text">
+          <span class="brand-title">DawaFinder</span>
+          <span class="brand-subtitle lang-ar">رادار الدواء</span>
+          <span class="brand-subtitle lang-en">Medicine Radar</span>
+        </div>
+      </a>
+      <button class="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+        <span>🌐</span>
+        <span id="langLabel">English</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero">
+    <div class="hero-badge lang-ar">📄 وثيقة قانونية رسمية</div>
+    <div class="hero-badge lang-en">📄 Official Legal Document</div>
+
+    <h1 class="lang-ar">سياسة الخصوصية</h1>
+    <h1 class="lang-en">Privacy Policy</h1>
+
+    <p class="lang-ar">
+      نحن في DawaFinder نلتزم بحماية خصوصيتك وبياناتك الشخصية.
+      توضح هذه السياسة كيفية جمعنا واستخدامنا وحمايتنا لمعلوماتك عند استخدام التطبيق.
+    </p>
+    <p class="lang-en">
+      At DawaFinder, we are committed to protecting your privacy and personal data.
+      This policy explains how we collect, use, and protect your information when you use our app.
+    </p>
+
+    <div class="hero-meta">
+      <div class="meta-chip">
+        <span>📅</span>
+        <span class="lang-ar">آخر تحديث: ديسمبر 2026</span>
+        <span class="lang-en">Last Updated: December 2026</span>
+      </div>
+      <div class="meta-chip">
+        <span>⚖️</span>
+        <span class="lang-ar">متوافق مع PDPL المصري</span>
+        <span class="lang-en">Compliant with Egypt PDPL</span>
+      </div>
+      <div class="meta-chip">
+        <span>✅</span>
+        <span class="lang-ar">جاهز لمتجر Google Play</span>
+        <span class="lang-en">Google Play Ready</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN LAYOUT ==================== -->
+  <div class="container">
+
+    <!-- ============ SIDEBAR TOC ============ -->
+    <aside class="toc">
+      <h3 class="lang-ar">المحتويات</h3>
+      <h3 class="lang-en">Contents</h3>
+      <ol>
+        <li><a href="#intro"><span class="lang-ar-inline">المقدمة</span><span class="lang-en-inline">Introduction</span></a></li>
+        <li><a href="#who"><span class="lang-ar-inline">من نحن</span><span class="lang-en-inline">Who We Are</span></a></li>
+        <li><a href="#collect"><span class="lang-ar-inline">المعلومات التي نجمعها</span><span class="lang-en-inline">Information We Collect</span></a></li>
+        <li><a href="#use"><span class="lang-ar-inline">كيف نستخدم البيانات</span><span class="lang-en-inline">How We Use Data</span></a></li>
+        <li><a href="#share"><span class="lang-ar-inline">مشاركة البيانات</span><span class="lang-en-inline">Data Sharing</span></a></li>
+        <li><a href="#security"><span class="lang-ar-inline">التخزين والأمان</span><span class="lang-en-inline">Storage & Security</span></a></li>
+        <li><a href="#rights"><span class="lang-ar-inline">حقوقك</span><span class="lang-en-inline">Your Rights</span></a></li>
+        <li><a href="#children"><span class="lang-ar-inline">خصوصية الأطفال</span><span class="lang-en-inline">Children's Privacy</span></a></li>
+        <li><a href="#transfer"><span class="lang-ar-inline">النقل الدولي</span><span class="lang-en-inline">International Transfers</span></a></li>
+        <li><a href="#third-party"><span class="lang-ar-inline">أطراف ثالثة</span><span class="lang-en-inline">Third Parties</span></a></li>
+        <li><a href="#changes"><span class="lang-ar-inline">التغييرات</span><span class="lang-en-inline">Changes</span></a></li>
+        <li><a href="#contact"><span class="lang-ar-inline">اتصل بنا</span><span class="lang-en-inline">Contact Us</span></a></li>
+        <li><a href="#law"><span class="lang-ar-inline">القانون الحاكم</span><span class="lang-en-inline">Governing Law</span></a></li>
+      </ol>
+    </aside>
+
+    <!-- ============ CONTENT ============ -->
+    <main class="content">
+
+      <!-- 1. INTRODUCTION -->
+      <section class="card" id="intro">
+        <h2><span class="num">1</span><span class="lang-ar">المقدمة</span><span class="lang-en">Introduction</span></h2>
+
+        <div class="lang-ar">
+          <p>
+            مرحباً بك في <strong>DawaFinder</strong> (رادار الدواء)، منصة موحدة للبحث عن الأدوية في مصر، تساعد المستخدمين على إيجاد الأدوية، وتحديد الصيدليات القريبة، والتبرع بالأدوية، وتمكين الصيدليات وشركات الأدوية من إدارة المخزون.
+          </p>
+          <p>
+            توضح سياسة الخصوصية هذه كيفية جمعنا واستخدامنا وتخزيننا ومشاركتنا وحمايتنا لمعلوماتك الشخصية عند استخدامك لتطبيق DawaFinder والخدمات المرتبطة به (يُشار إليها مجتمعةً بـ "الخدمة").
+          </p>
+          <div class="callout callout-info">
+            <strong>باستخدامك لتطبيق DawaFinder، فإنك توافق على الممارسات الموضحة في هذه السياسة.</strong>
+            إذا كنت لا توافق، يُرجى عدم استخدام التطبيق.
+          </div>
+          <p><strong>تمت صياغة هذه السياسة لتتوافق مع:</strong></p>
+          <ul>
+            <li>قانون حماية البيانات الشخصية المصري رقم 151 لسنة 2020 (PDPL)</li>
+            <li>سياسات برنامج مطوّري Google Play (Data Safety وتطبيقات الصحة)</li>
+            <li>إرشادات مراجعة Apple App Store (الخصوصية)</li>
+            <li>مبادئ اللائحة العامة لحماية البيانات (GDPR) للمستخدمين في المنطقة الاقتصادية الأوروبية</li>
+          </ul>
+        </div>
+
+        <div class="lang-en">
+          <p>
+            Welcome to <strong>DawaFinder</strong>, a unified medicine availability platform for Egypt. DawaFinder helps users search for medicines, locate nearby pharmacies, donate medicines, and enables pharmacies and pharmaceutical companies to manage inventory.
+          </p>
+          <p>
+            This Privacy Policy explains how we collect, use, store, share, and protect your personal information when you use the DawaFinder mobile application and related services (collectively, the "Service").
+          </p>
+          <div class="callout callout-info">
+            <strong>By using DawaFinder, you agree to the practices described in this policy.</strong>
+            If you do not agree, please do not use the Service.
+          </div>
+          <p><strong>This policy is drafted to align with:</strong></p>
+          <ul>
+            <li>Egypt's Personal Data Protection Law No. 151 of 2020 (PDPL)</li>
+            <li>Google Play Developer Program Policies (Data Safety & Health Apps)</li>
+            <li>Apple App Store Review Guidelines (Privacy)</li>
+            <li>GDPR principles for users in the European Economic Area</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 2. WHO WE ARE -->
+      <section class="card" id="who">
+        <h2><span class="num">2</span><span class="lang-ar">من نحن</span><span class="lang-en">Who We Are</span></h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">البند</span><span class="lang-en-inline">Item</span></th>
+                <th><span class="lang-ar-inline">التفاصيل</span><span class="lang-en-inline">Details</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="lang-ar-inline">المتحكم في البيانات</strong><strong class="lang-en-inline">Data Controller</strong></td>
+                <td>DawaFinder</td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">اسم التطبيق</strong><strong class="lang-en-inline">App Name</strong></td>
+                <td>DawaFinder | رادار الدواء</td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">المنصة</strong><strong class="lang-en-inline">Platform</strong></td>
+                <td><span class="lang-ar-inline">تطبيق جوال (Android و iOS)</span><span class="lang-en-inline">Mobile application (Android & iOS)</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">البريد الإلكتروني للخصوصية</strong><strong class="lang-en-inline">Privacy Email</strong></td>
+                <td><a href="mailto:privacy@dawafinder.app">privacy@dawafinder.app</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 3. INFORMATION WE COLLECT -->
+      <section class="card" id="collect">
+        <h2><span class="num">3</span><span class="lang-ar">المعلومات التي نجمعها</span><span class="lang-en">Information We Collect</span></h2>
+
+        <div class="callout callout-success lang-ar">
+          نتبع مبدأ <strong>تقليل البيانات (Data Minimization)</strong> — لا نجمع سوى ما هو ضروري لتشغيل DawaFinder.
+        </div>
+        <div class="callout callout-success lang-en">
+          We follow the principle of <strong>data minimization</strong> — we collect only what is necessary to operate DawaFinder.
+        </div>
+
+        <h3 class="lang-ar">3.1 المعلومات التي تقدّمها مباشرة</h3>
+        <h3 class="lang-en">3.1 Information You Provide Directly</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">الفئة</span><span class="lang-en-inline">Category</span></th>
+                <th><span class="lang-ar-inline">أمثلة</span><span class="lang-en-inline">Examples</span></th>
+                <th><span class="lang-ar-inline">لماذا نحتاجها</span><span class="lang-en-inline">Why We Need It</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="lang-ar-inline">معلومات الحساب</strong><strong class="lang-en-inline">Account Information</strong></td>
+                <td><span class="lang-ar-inline">الاسم الكامل، البريد الإلكتروني، رقم الهاتف، كلمة المرور (مُشفَّرة)</span><span class="lang-en-inline">Full name, email, phone number, hashed password</span></td>
+                <td><span class="lang-ar-inline">إنشاء حسابك وتأمينه</span><span class="lang-en-inline">To create and secure your account</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">معلومات الملف الشخصي</strong><strong class="lang-en-inline">Profile Information</strong></td>
+                <td><span class="lang-ar-inline">صورة الملف، المدينة، المحافظة</span><span class="lang-en-inline">Photo, city, governorate</span></td>
+                <td><span class="lang-ar-inline">تخصيص تجربتك وعرض الصيدليات القريبة</span><span class="lang-en-inline">Personalization and nearby pharmacies</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">معلومات التبرع</strong><strong class="lang-en-inline">Donation Information</strong></td>
+                <td><span class="lang-ar-inline">اسم الدواء، الكمية، تاريخ الانتهاء، صور</span><span class="lang-en-inline">Medicine name, quantity, expiry, photos</span></td>
+                <td><span class="lang-ar-inline">عرض وإدارة تبرعات الأدوية</span><span class="lang-en-inline">To list and manage donations</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">معلومات الصيدلية/الشركة</strong><strong class="lang-en-inline">Pharmacy/Company Info</strong></td>
+                <td><span class="lang-ar-inline">اسم النشاط، رقم الترخيص، العنوان، ساعات العمل</span><span class="lang-en-inline">Business name, license, address, hours</span></td>
+                <td><span class="lang-ar-inline">التحقق من الصيدليات وعرضها</span><span class="lang-en-inline">Verification and listing</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="lang-ar">3.2 المعلومات المجمعة تلقائياً</h3>
+        <h3 class="lang-en">3.2 Information Collected Automatically</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">الفئة</span><span class="lang-en-inline">Category</span></th>
+                <th><span class="lang-ar-inline">أمثلة</span><span class="lang-en-inline">Examples</span></th>
+                <th><span class="lang-ar-inline">الغرض</span><span class="lang-en-inline">Purpose</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="lang-ar-inline">معلومات الجهاز</strong><strong class="lang-en-inline">Device Info</strong></td>
+                <td><span class="lang-ar-inline">طراز الجهاز، نظام التشغيل، إصدار التطبيق</span><span class="lang-en-inline">Device model, OS, app version</span></td>
+                <td><span class="lang-ar-inline">الوظائف، الأمان، تقارير الأعطال</span><span class="lang-en-inline">Functionality, security, crash reports</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">بيانات الاستخدام</strong><strong class="lang-en-inline">Usage Data</strong></td>
+                <td><span class="lang-ar-inline">استعلامات البحث، الأدوية المشاهدة، الميزات المستخدمة</span><span class="lang-en-inline">Search queries, medicines viewed, features used</span></td>
+                <td><span class="lang-ar-inline">تحسين نتائج البحث وفهم الاستخدام</span><span class="lang-en-inline">Improve search and understand usage</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">بيانات السجلات</strong><strong class="lang-en-inline">Log Data</strong></td>
+                <td><span class="lang-ar-inline">عنوان IP، أوقات الوصول، سجلات الأخطاء</span><span class="lang-en-inline">IP address, access times, error logs</span></td>
+                <td><span class="lang-ar-inline">الأمان، منع الاحتيال، استكشاف الأخطاء</span><span class="lang-en-inline">Security, fraud prevention, troubleshooting</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="lang-ar">3.3 المعلومات المجمعة بإذنك</h3>
+        <h3 class="lang-en">3.3 Information Collected with Your Permission</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">الإذن</span><span class="lang-en-inline">Permission</span></th>
+                <th><span class="lang-ar-inline">ما نصل إليه</span><span class="lang-en-inline">What We Access</span></th>
+                <th><span class="lang-ar-inline">الغرض</span><span class="lang-en-inline">Purpose</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="lang-ar-inline">الموقع</strong><strong class="lang-en-inline">Location</strong></td>
+                <td><span class="lang-ar-inline">الموقع الجغرافي الدقيق والتقريبي</span><span class="lang-en-inline">Precise & approximate location</span></td>
+                <td><span class="lang-ar-inline">عرض الصيدليات القريبة</span><span class="lang-en-inline">Show nearby pharmacies</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">الكاميرا</strong><strong class="lang-en-inline">Camera</strong></td>
+                <td><span class="lang-ar-inline">بث الكاميرا</span><span class="lang-en-inline">Camera feed</span></td>
+                <td><span class="lang-ar-inline">مسح الباركود وتصوير الأدوية</span><span class="lang-en-inline">Barcode scan, donation photos</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">الصور/التخزين</strong><strong class="lang-en-inline">Photos/Storage</strong></td>
+                <td><span class="lang-ar-inline">الصور المختارة</span><span class="lang-en-inline">Selected images</span></td>
+                <td><span class="lang-ar-inline">رفع صور الأدوية أو الملف الشخصي</span><span class="lang-en-inline">Upload medicine or profile images</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">الميكروفون</strong><strong class="lang-en-inline">Microphone</strong></td>
+                <td><span class="lang-ar-inline">مدخل صوتي (اختياري)</span><span class="lang-en-inline">Voice input (optional)</span></td>
+                <td><span class="lang-ar-inline">البحث الصوتي</span><span class="lang-en-inline">Voice search</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">الإشعارات</strong><strong class="lang-en-inline">Notifications</strong></td>
+                <td><span class="lang-ar-inline">رمز إشعارات Push</span><span class="lang-en-inline">Push notification token</span></td>
+                <td><span class="lang-ar-inline">تنبيهك عند توفر دواء</span><span class="lang-en-inline">Alert when medicine is available</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout callout-warning lang-ar">
+          <strong>لا نصل أبداً إلى الكاميرا أو الميكروفون أو الموقع أو مكتبة الصور في الخلفية.</strong>
+          يتم طلب الأذونات فقط عند استخدامك للميزة المعنية، وبالحد الأدنى الضروري فقط.
+        </div>
+        <div class="callout callout-warning lang-en">
+          <strong>We never access your camera, microphone, location, or photo library in the background.</strong>
+          Permissions are requested only when you use the relevant feature, and only for the minimum scope necessary.
+        </div>
+
+        <h3 class="lang-ar">3.4 المعلومات المتعلقة بالصحة</h3>
+        <h3 class="lang-en">3.4 Health-Related Information</h3>
+        <div class="lang-ar">
+          <p>
+            DawaFinder هو <strong>منصة توفر الأدوية</strong> — وليس نظام سجلات طبية. لا نخزّن تاريخك الطبي الشخصي أو تشخيصاتك أو وصفاتك الطبية.
+          </p>
+          <p>
+            ومع ذلك، ولأنك قد تبحث عن أدوية أو تتبرع بها، فقد تُشير بعض المعلومات التي تقدمها إلى حالات صحية. بموجب قانون PDPL المصري، تُصنَّف البيانات الصحية كـ <strong>بيانات شخصية حساسة</strong> تتطلب حماية إضافية.
+          </p>
+          <p><strong>التزاماتنا:</strong></p>
+          <ul>
+            <li>لا نستخدم استعلامات البحث لبناء ملف صحي شخصي.</li>
+            <li>تُجمَّع استعلامات البحث وتُجهَّل الهوية قبل استخدامها للتحليلات أو الميزات الشائعة.</li>
+            <li>تُظهر قوائم التبرع فقط: اسم الدواء، الكمية، تاريخ الانتهاء — <strong>ولا تُظهر هوية المتبرع</strong> إلا إذا اختار الكشف عنها.</li>
+            <li>لا نبيع البيانات الصحية لأي طرف ثالث.</li>
+          </ul>
+        </div>
+        <div class="lang-en">
+          <p>
+            DawaFinder is a <strong>medicine availability platform</strong> — it is not a medical records system, and we do not store your personal medical history, diagnoses, or prescriptions.
+          </p>
+          <p>
+            However, because you may search for medicines or donate medicines, some information you provide could imply health conditions. Under Egypt's PDPL, health data is classified as <strong>sensitive personal data</strong> and requires additional protection.
+          </p>
+          <p><strong>Our commitment:</strong></p>
+          <ul>
+            <li>We do not use your search queries to build a personal health profile.</li>
+            <li>Search queries are aggregated and anonymized before being used for analytics or trending features.</li>
+            <li>Donation listings show only the medicine name, quantity, and expiry date — <strong>never the donor's identity</strong> unless the donor chooses to disclose it.</li>
+            <li>We do not sell health-related data to third parties.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 4. HOW WE USE -->
+      <section class="card" id="use">
+        <h2><span class="num">4</span><span class="lang-ar">كيف نستخدم بياناتك</span><span class="lang-en">How We Use Your Data</span></h2>
+
+        <ol class="lang-ar">
+          <li><strong>تقديم الخدمة</strong> — تمكين البحث عن الأدوية، تحديد موقع الصيدليات، قوائم التبرعات، وإدارة المخزون.</li>
+          <li><strong>تخصيص التجربة</strong> — عرض الصيدليات والأدوية ذات الصلة بموقعك.</li>
+          <li><strong>إرسال التنبيهات التي تطلبها</strong> — إشعارك عند توفر دواء (فقط إذا فعّلت هذه الميزة).</li>
+          <li><strong>التحقق من الصيدليات والشركات</strong> — التأكد من تراخيص الأعمال لحماية المستخدمين من القوائم المزيفة.</li>
+          <li><strong>تحسين الخدمة</strong> — تحليل أنماط الاستخدام المجمّعة لجعل البحث أسرع وأدق.</li>
+          <li><strong>ضمان الأمان</strong> — كشف ومنع الاحتيال وإساءة الاستخدام والوصول غير المصرح به.</li>
+          <li><strong>الامتثال للالتزامات القانونية</strong> — الاستجابة للطلبات القانونية من السلطات المصرية عند الاقتضاء.</li>
+        </ol>
+        <ol class="lang-en">
+          <li><strong>To provide the Service</strong> — enabling medicine search, pharmacy location, donation listings, and inventory management.</li>
+          <li><strong>To personalize your experience</strong> — showing pharmacies and medicines relevant to your location.</li>
+          <li><strong>To send alerts you request</strong> — notifying you when a medicine becomes available (only if you enable this feature).</li>
+          <li><strong>To verify pharmacies and companies</strong> — confirming business licenses to protect users from fraudulent listings.</li>
+          <li><strong>To improve the Service</strong> — analyzing aggregated usage patterns to make search faster and more accurate.</li>
+          <li><strong>To ensure security</strong> — detecting and preventing fraud, abuse, and unauthorized access.</li>
+          <li><strong>To comply with legal obligations</strong> — responding to lawful requests from Egyptian authorities when required by law.</li>
+        </ol>
+
+        <div class="callout callout-warning lang-ar">
+          <strong>لا نستخدم بياناتك في:</strong> الإعلانات، بيع البيانات لوسطاء، بناء ملفات صحية شخصية، أو أي غرض غير مرتبط بالخدمة.
+        </div>
+        <div class="callout callout-warning lang-en">
+          <strong>We do NOT use your data for:</strong> advertising or targeted marketing, selling to data brokers, building personal health profiles, or any purpose unrelated to the Service.
+        </div>
+      </section>
+
+      <!-- 5. SHARING -->
+      <section class="card" id="share">
+        <h2><span class="num">5</span><span class="lang-ar">كيف نشارك بياناتك</span><span class="lang-en">How We Share Your Data</span></h2>
+
+        <div class="callout callout-success lang-ar">
+          <strong>لا نبيع بياناتك الشخصية أبداً.</strong> نشارك المعلومات فقط في الحالات المحدودة التالية.
+        </div>
+        <div class="callout callout-success lang-en">
+          <strong>We never sell your personal data.</strong> We share information only in these limited circumstances.
+        </div>
+
+        <h3 class="lang-ar">5.1 مع مستخدمين آخرين (معلومات عامة)</h3>
+        <h3 class="lang-en">5.1 With Other Users (Public Information)</h3>
+        <div class="lang-ar">
+          <ul>
+            <li><strong>قوائم الصيدليات والشركات</strong> (الاسم، العنوان، ساعات العمل، بيانات الاتصال) <strong>مرئية علناً</strong> — وهذا أساسي للخدمة.</li>
+            <li><strong>قوائم التبرع</strong> تُظهر اسم الدواء، الكمية، تاريخ الانتهاء، والصور — <strong>وليس</strong> بيانات المتبرع الشخصية إلا إذا اختار مشاركتها.</li>
+          </ul>
+        </div>
+        <div class="lang-en">
+          <ul>
+            <li><strong>Pharmacy and company listings</strong> (name, address, working hours, contact details) are <strong>publicly visible</strong> — this is essential to the Service.</li>
+            <li><strong>Donation listings</strong> show the medicine name, quantity, expiry date, and photos — <strong>not</strong> the donor's personal contact details unless the donor chooses to share them.</li>
+          </ul>
+        </div>
+
+        <h3 class="lang-ar">5.2 مع مزودي الخدمات</h3>
+        <h3 class="lang-en">5.2 With Service Providers</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">المزود</span><span class="lang-en-inline">Provider</span></th>
+                <th><span class="lang-ar-inline">الغرض</span><span class="lang-en-inline">Purpose</span></th>
+                <th><span class="lang-ar-inline">موقع البيانات</span><span class="lang-en-inline">Data Location</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Supabase</strong></td>
+                <td><span class="lang-ar-inline">قاعدة البيانات، المصادقة، تخزين الملفات</span><span class="lang-en-inline">Database, auth, file storage</span></td>
+                <td><span class="lang-ar-inline">AWS (المنطقة التي نختارها)</span><span class="lang-en-inline">AWS (region we select)</span></td>
+              </tr>
+              <tr>
+                <td><strong>Google Play Services</strong></td>
+                <td><span class="lang-ar-inline">توزيع التطبيق، تقارير الأعطال</span><span class="lang-en-inline">App distribution, crash reports</span></td>
+                <td><span class="lang-ar-inline">عالمي</span><span class="lang-en-inline">Global</span></td>
+              </tr>
+              <tr>
+                <td><strong>Apple App Store</strong></td>
+                <td><span class="lang-ar-inline">توزيع التطبيق</span><span class="lang-en-inline">App distribution</span></td>
+                <td><span class="lang-ar-inline">عالمي</span><span class="lang-en-inline">Global</span></td>
+              </tr>
+              <tr>
+                <td><strong>Sentry</strong> <span class="lang-ar-inline">(إن فُعّل)</span><span class="lang-en-inline">(if enabled)</span></td>
+                <td><span class="lang-ar-inline">مراقبة الأعطال والأخطاء</span><span class="lang-en-inline">Crash and error monitoring</span></td>
+                <td><span class="lang-ar-inline">عالمي</span><span class="lang-en-inline">Global</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="lang-ar">
+          يعالج هؤلاء المزودون البيانات <strong>فقط وفقاً لتعليماتنا</strong> ويلتزمون بالتزامات السرية التعاقدية. يحتفظ Supabase بشهادة <strong>ISO 27001</strong> ويدعم <strong>اتفاقيات معالجة البيانات المتوافقة مع GDPR</strong>.
+        </p>
+        <p class="lang-en">
+          These providers process data <strong>only on our instructions</strong> and are bound by contractual confidentiality obligations. Supabase maintains <strong>ISO 27001</strong> certification and supports <strong>GDPR-compliant data processing agreements (DPA)</strong>.
+        </p>
+
+        <h3 class="lang-ar">5.3 لأسباب قانونية</h3>
+        <h3 class="lang-en">5.3 For Legal Reasons</h3>
+        <p class="lang-ar">
+          قد نكشف عن المعلومات إذا طُلب منا ذلك بموجب القانون المصري، أو أمر محكمة، أو سلطة تنظيمية، أو إذا كان ذلك ضرورياً لحماية سلامة المستخدمين أو الجمهور.
+        </p>
+        <p class="lang-en">
+          We may disclose information if required by Egyptian law, court order, or regulatory authority, or if necessary to protect the safety of users or the public.
+        </p>
+
+        <h3 class="lang-ar">5.4 نقل الأعمال</h3>
+        <h3 class="lang-en">5.4 Business Transfers</h3>
+        <p class="lang-ar">
+          إذا استُحوذ على DawaFinder أو اندمج، فقد تُنقل معلومات المستخدمين كجزء من الصفقة. سنُخطرك قبل أن تصبح بياناتك خاضعة لسياسة خصوصية مختلفة.
+        </p>
+        <p class="lang-en">
+          If DawaFinder is acquired or merged, user information may be transferred as part of the transaction. We will notify you before your data becomes subject to a different privacy policy.
+        </p>
+      </section>
+
+      <!-- 6. STORAGE & SECURITY -->
+      <section class="card" id="security">
+        <h2><span class="num">6</span><span class="lang-ar">التخزين والأمان</span><span class="lang-en">Storage & Security</span></h2>
+
+        <h3 class="lang-ar">6.1 أين نخزن البيانات</h3>
+        <h3 class="lang-en">6.1 Where We Store Data</h3>
+        <p class="lang-ar">
+          تُخزَّن بياناتك على بنية <strong>Supabase</strong> التحتية، المستضافة على <strong>Amazon Web Services (AWS)</strong>. نختار منطقة الاستضافة لتحقيق التوازن بين الأداء للمستخدمين المصريين والمتطلبات القانونية.
+        </p>
+        <p class="lang-en">
+          Your data is stored on <strong>Supabase</strong> infrastructure, hosted on <strong>Amazon Web Services (AWS)</strong>. We select the hosting region to balance performance for Egyptian users with legal requirements.
+        </p>
+
+        <h3 class="lang-ar">6.2 كيف نحمي البيانات</h3>
+        <h3 class="lang-en">6.2 How We Protect Data</h3>
+        <p class="lang-ar">نطبق <strong>تدابير تقنية وتنظيمية بمعايير الصناعة</strong>، تشمل:</p>
+        <p class="lang-en">We implement <strong>industry-standard technical and organizational measures</strong>, including:</p>
+        <ul class="lang-ar">
+          <li><strong>التشفير أثناء النقل</strong> (TLS/HTTPS لجميع الاتصالات)</li>
+          <li><strong>التشفير عند التخزين</strong> (قاعدة البيانات وتخزين الملفات)</li>
+          <li><strong>أمان مستوى الصف (RLS)</strong> في قاعدة البيانات — لا يمكن للمستخدم الوصول إلا لبياناته</li>
+          <li><strong>كلمات مرور مُشفَّرة</strong> (لا نخزن كلمات مرور نصية أبداً)</li>
+          <li><strong>مفاتيح API وأسرار</strong> مخزنة بأمان، لا في تطبيق الجوال</li>
+          <li><strong>مراجعات أمنية منتظمة</strong> وتحديثات للتبعيات</li>
+          <li><strong>ضوابط وصول</strong> تحد من الوصول إلى بيانات المستخدمين داخل فريقنا</li>
+        </ul>
+        <ul class="lang-en">
+          <li><strong>Encryption in transit</strong> (TLS/HTTPS for all communications)</li>
+          <li><strong>Encryption at rest</strong> (database and file storage encryption)</li>
+          <li><strong>Row-Level Security (RLS)</strong> in the database — users can only access their own data</li>
+          <li><strong>Hashed passwords</strong> (we never store plain-text passwords)</li>
+          <li><strong>API keys and secrets</strong> stored securely, never in the mobile app</li>
+          <li><strong>Regular security reviews</strong> and dependency updates</li>
+          <li><strong>Access controls</strong> limiting who within our team can access user data</li>
+        </ul>
+
+        <h3 class="lang-ar">6.3 الاحتفاظ بالبيانات</h3>
+        <h3 class="lang-en">6.3 Data Retention</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">نوع البيانات</span><span class="lang-en-inline">Data Type</span></th>
+                <th><span class="lang-ar-inline">مدة الاحتفاظ</span><span class="lang-en-inline">Retention Period</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="lang-ar-inline">معلومات الحساب</span><span class="lang-en-inline">Account information</span></td>
+                <td><span class="lang-ar-inline">حتى تحذف حسابك</span><span class="lang-en-inline">Until you delete your account</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-ar-inline">استعلامات البحث (مجهولة)</span><span class="lang-en-inline">Search queries (anonymized)</span></td>
+                <td><span class="lang-ar-inline">حتى 12 شهراً للتحليلات</span><span class="lang-en-inline">Up to 12 months for analytics</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-ar-inline">قوائم التبرع</span><span class="lang-en-inline">Donation listings</span></td>
+                <td><span class="lang-ar-inline">حتى إتمام التبرع أو انتهائه</span><span class="lang-en-inline">Until donation completed or expires</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-ar-inline">قوائم الصيدليات/الشركات</span><span class="lang-en-inline">Pharmacy/company listings</span></td>
+                <td><span class="lang-ar-inline">حتى إغلاق الحساب</span><span class="lang-en-inline">Until account is closed</span></td>
+              </tr>
+              <tr>
+                <td><span class="lang-ar-inline">سجلات الأمان</span><span class="lang-en-inline">Security logs</span></td>
+                <td><span class="lang-ar-inline">حتى 90 يوماً</span><span class="lang-en-inline">Up to 90 days</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="lang-ar">
+          عند حذف حسابك، نحذف أو نُجهّل هوية بياناتك الشخصية خلال <strong>30 يوماً</strong>، إلا حيث يُلزمنا القانون بالاحتفاظ بها.
+        </p>
+        <p class="lang-en">
+          When you delete your account, we delete or anonymize your personal data within <strong>30 days</strong>, except where we are legally required to retain it.
+        </p>
+      </section>
+
+      <!-- 7. YOUR RIGHTS -->
+      <section class="card" id="rights">
+        <h2><span class="num">7</span><span class="lang-ar">حقوقك</span><span class="lang-en">Your Rights</span></h2>
+
+        <p class="lang-ar">بموجب قانون PDPL المصري وقوانين الخصوصية المعمول بها، يحق لك:</p>
+        <p class="lang-en">Under Egypt's PDPL and applicable privacy laws, you have the right to:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><span class="lang-ar-inline">الحق</span><span class="lang-en-inline">Right</span></th>
+                <th><span class="lang-ar-inline">المعنى</span><span class="lang-en-inline">What It Means</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong class="lang-ar-inline">الوصول</strong><strong class="lang-en-inline">Access</strong></td>
+                <td><span class="lang-ar-inline">طلب نسخة من بياناتك الشخصية التي نحتفظ بها</span><span class="lang-en-inline">Request a copy of the personal data we hold</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">التصحيح</strong><strong class="lang-en-inline">Correction</strong></td>
+                <td><span class="lang-ar-inline">طلب تصحيح البيانات غير الدقيقة أو غير المكتملة</span><span class="lang-en-inline">Ask us to correct inaccurate or incomplete data</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">الحذف</strong><strong class="lang-en-inline">Deletion</strong></td>
+                <td><span class="lang-ar-inline">طلب حذف حسابك وبياناتك الشخصية</span><span class="lang-en-inline">Ask us to delete your account and personal data</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">التقييد</strong><strong class="lang-en-inline">Restriction</strong></td>
+                <td><span class="lang-ar-inline">طلب الحد من كيفية استخدامنا لبياناتك</span><span class="lang-en-inline">Ask us to limit how we use your data</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">الاعتراض</strong><strong class="lang-en-inline">Objection</strong></td>
+                <td><span class="lang-ar-inline">الاعتراض على أنواع معينة من المعالجة</span><span class="lang-en-inline">Object to certain types of processing</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">قابلية النقل</strong><strong class="lang-en-inline">Portability</strong></td>
+                <td><span class="lang-ar-inline">استلام بياناتك بصيغة قابلة للقراءة آلياً</span><span class="lang-en-inline">Receive your data in a machine-readable format</span></td>
+              </tr>
+              <tr>
+                <td><strong class="lang-ar-inline">سحب الموافقة</strong><strong class="lang-en-inline">Withdraw Consent</strong></td>
+                <td><span class="lang-ar-inline">إلغاء أي إذن منحته سابقاً (الموقع، الكاميرا...)</span><span class="lang-en-inline">Revoke any permission you previously granted (location, camera, etc.)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="lang-ar">
+          <strong>لممارسة أي من هذه الحقوق</strong>، راسلنا على <a href="mailto:privacy@dawafinder.app">privacy@dawafinder.app</a>. سنرد خلال <strong>30 يوماً</strong>. يمكنك أيضاً حذف حسابك مباشرة من شاشة الإعدادات في التطبيق.
+        </p>
+        <p class="lang-en">
+          <strong>To exercise any of these rights</strong>, email us at <a href="mailto:privacy@dawafinder.app">privacy@dawafinder.app</a>. We will respond within <strong>30 days</strong>. You may also delete your account directly from the app's Settings screen.
+        </p>
+
+        <div class="callout callout-info lang-ar">
+          <strong>للمستخدمين في المنطقة الاقتصادية الأوروبية:</strong> لديك حقوق إضافية بموجب GDPR، بما في ذلك الحق في تقديم شكوى إلى سلطة حماية البيانات المحلية.
+        </div>
+        <div class="callout callout-info lang-en">
+          <strong>For users in the EEA:</strong> You have additional rights under GDPR, including the right to lodge a complaint with your local data protection authority.
+        </div>
+      </section>
+
+      <!-- 8. CHILDREN -->
+      <section class="card" id="children">
+        <h2><span class="num">8</span><span class="lang-ar">خصوصية الأطفال</span><span class="lang-en">Children's Privacy</span></h2>
+
+        <p class="lang-ar">
+          DawaFinder <strong>ليس مخصصاً للأطفال دون 13 عاماً</strong>. لا نجمع بيانات شخصية من الأطفال عن قصد. إذا علمنا أن طفلاً دون 13 عاماً قد قدّم لنا بيانات شخصية، فسنحذفها فوراً.
+        </p>
+        <p class="lang-en">
+          DawaFinder is <strong>not intended for children under 13 years of age</strong>. We do not knowingly collect personal data from children. If we learn that a child under 13 has provided us with personal data, we will delete it promptly.
+        </p>
+
+        <p class="lang-ar">
+          إذا كنت والداً أو وصياً وتعتقد أن طفلك استخدم DawaFinder، يُرجى الاتصال بنا على <a href="mailto:privacy@dawafinder.app">privacy@dawafinder.app</a>.
+        </p>
+        <p class="lang-en">
+          If you are a parent or guardian and believe your child has used DawaFinder, please contact us at <a href="mailto:privacy@dawafinder.app">privacy@dawafinder.app</a>.
+        </p>
+
+        <div class="callout callout-warning lang-ar">
+          <strong>للمستخدمين في مصر:</strong> تُصنَّف بيانات الأطفال كبيانات شخصية حساسة بموجب قانون PDPL، ونتخذ احتياطات إضافية لمنع جمعها.
+        </div>
+        <div class="callout callout-warning lang-en">
+          <strong>For users in Egypt:</strong> Children's data is classified as sensitive personal data under the PDPL, and we take additional precautions to prevent its collection.
+        </div>
+      </section>
+
+      <!-- 9. INTERNATIONAL TRANSFERS -->
+      <section class="card" id="transfer">
+        <h2><span class="num">9</span><span class="lang-ar">النقل الدولي للبيانات</span><span class="lang-en">International Data Transfers</span></h2>
+
+        <p class="lang-ar">
+          يُدار DawaFinder من مصر. قد تُنقل بياناتك إلى دول يعمل فيها مزودو الخدمة (بما في ذلك الولايات المتحدة والاتحاد الأوروبي، اعتماداً على منطقة Supabase التي نختارها).
+        </p>
+        <p class="lang-en">
+          DawaFinder is operated from Egypt. Your data may be transferred to and processed in countries where our service providers operate (including the United States and the European Union, depending on the Supabase region we select).
+        </p>
+        <p class="lang-ar">
+          عندما ننقل البيانات خارج مصر، نضمن وجود ضمانات مناسبة، بما في ذلك البنود التعاقدية القياسية والاعتماد على مزودين حاصلين على شهادات حماية بيانات كافية (مثل ISO 27001 والتوافق مع GDPR لدى Supabase).
+        </p>
+        <p class="lang-en">
+          When we transfer data outside Egypt, we ensure appropriate safeguards are in place, including standard contractual clauses and reliance on providers with adequate data protection certifications (such as Supabase's ISO 27001 and GDPR compliance).
+        </p>
+      </section>
+
+      <!-- 10. THIRD PARTIES -->
+      <section class="card" id="third-party">
+        <h2><span class="num">10</span><span class="lang-ar">الروابط والخدمات الخارجية</span><span class="lang-en">Third-Party Links and Services</span></h2>
+
+        <p class="lang-ar">
+          قد يحتوي DawaFinder على روابط لمواقع أو خدمات خارجية (مثل Google Maps للاتجاهات، وWhatsApp للتواصل مع الصيدليات). <strong>نحن غير مسؤولين</strong> عن ممارسات الخصوصية لهذه الأطراف. نشجعك على قراءة سياسات الخصوصية الخاصة بهم قبل تقديم أي معلومات شخصية.
+        </p>
+        <p class="lang-en">
+          DawaFinder may contain links to third-party websites or services (e.g., Google Maps for directions, WhatsApp for contacting pharmacies). We are <strong>not responsible</strong> for the privacy practices of these third parties. We encourage you to read their privacy policies before providing any personal information.
+        </p>
+      </section>
+
+      <!-- 11. CHANGES -->
+      <section class="card" id="changes">
+        <h2><span class="num">11</span><span class="lang-ar">التغييرات على هذه السياسة</span><span class="lang-en">Changes to This Policy</span></h2>
+
+        <p class="lang-ar">قد نُحدّث سياسة الخصوصية من وقت لآخر. عند فعل ذلك:</p>
+        <p class="lang-en">We may update this Privacy Policy from time to time. When we do:</p>
+
+        <ul class="lang-ar">
+          <li>سنُحدّث تاريخ <strong>"آخر تحديث"</strong> أعلى الصفحة.</li>
+          <li>للتغييرات <strong>الجوهرية</strong>، سنُخطرك عبر التطبيق أو البريد الإلكتروني قبل سريان التغيير.</li>
+          <li>استمرارك في استخدام DawaFinder بعد تاريخ السريان يُعدّ موافقةً على السياسة المُحدّثة.</li>
+        </ul>
+        <ul class="lang-en">
+          <li>We will update the <strong>"Last Updated"</strong> date at the top of this page.</li>
+          <li>For <strong>material changes</strong>, we will notify you through the app or by email before the change takes effect.</li>
+          <li>Your continued use of DawaFinder after the effective date constitutes acceptance of the updated policy.</li>
+        </ul>
+
+        <p class="lang-ar">نشجعك على مراجعة هذه الصفحة بشكل دوري.</p>
+        <p class="lang-en">We encourage you to review this page periodically.</p>
+      </section>
+
+      <!-- 12. CONTACT -->
+      <section class="contact-card" id="contact">
+        <h2 class="lang-ar">اتصل بنا</h2>
+        <h2 class="lang-en">Contact Us</h2>
+
+        <p class="lang-ar">
+          إذا كان لديك أي أسئلة أو استفسارات أو طلبات بخصوص سياسة الخصوصية هذه أو بياناتك الشخصية، يُرجى التواصل معنا:
+        </p>
+        <p class="lang-en">
+          If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us:
+        </p>
+
+        <div class="contact-buttons">
+          <a href="mailto:privacy@dawafinder.app" class="contact-btn">
+            <span>📧</span>
+            <span>privacy@dawafinder.app</span>
+          </a>
+          <a href="https://dawafinder.app" class="contact-btn outline">
+            <span>🌐</span>
+            <span class="lang-ar-inline">زيارة الموقع</span>
+            <span class="lang-en-inline">Visit Website</span>
+          </a>
+        </div>
+
+        <p style="margin-top: 24px; font-size: 14px;" class="lang-ar">
+          نهدف إلى الرد على جميع الاستفسارات المتعلقة بالخصوصية خلال <strong>30 يوماً</strong>.
+        </p>
+        <p style="margin-top: 24px; font-size: 14px;" class="lang-en">
+          We aim to respond to all privacy-related inquiries within <strong>30 days</strong>.
+        </p>
+      </section>
+
+      <!-- 13. GOVERNING LAW -->
+      <section class="card" id="law">
+        <h2><span class="num">13</span><span class="lang-ar">القانون الحاكم</span><span class="lang-en">Governing Law</span></h2>
+
+        <p class="lang-ar">
+          تخضع سياسة الخصوصية هذه لقوانين <strong>جمهورية مصر العربية</strong>، بما في ذلك قانون حماية البيانات الشخصية رقم 151 لسنة 2020 ولائحته التنفيذية.
+        </p>
+        <p class="lang-en">
+          This Privacy Policy is governed by the laws of the <strong>Arab Republic of Egypt</strong>, including the Personal Data Protection Law No. 151 of 2020 and its executive regulations.
+        </p>
+        <p class="lang-ar">
+          تخضع أي نزاعات تنشأ عن هذه السياسة للاختصاص القضائي الحصري لمحاكم القاهرة، مصر.
+        </p>
+        <p class="lang-en">
+          Any disputes arising from this policy shall be subject to the exclusive jurisdiction of the courts of Cairo, Egypt.
+        </p>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="brand-line">DawaFinder | رادار الدواء</div>
+    <p class="lang-ar">© 2026 DawaFinder. جميع الحقوق محفوظة.</p>
+    <p class="lang-en">© 2026 DawaFinder. All rights reserved.</p>
+    <p style="margin-top: 12px; font-style: italic;" class="lang-ar">داؤك، في كل مكان.</p>
+    <p style="margin-top: 12px; font-style: italic;" class="lang-en">Your Medicine, Everywhere.</p>
+  </footer>
+
+  <!-- ==================== LANGUAGE TOGGLE SCRIPT ==================== -->
+  <script>
+    function toggleLang() {
+      const html = document.documentElement;
+      const label = document.getElementById('langLabel');
+      const isArabic = html.getAttribute('lang') === 'ar';
+
+      if (isArabic) {
+        html.setAttribute('lang', 'en');
+        html.setAttribute('dir', 'ltr');
+        label.textContent = 'العربية';
+        document.title = 'Privacy Policy — DawaFinder';
+      } else {
+        html.setAttribute('lang', 'ar');
+        html.setAttribute('dir', 'rtl');
+        label.textContent = 'English';
+        document.title = 'سياسة الخصوصية — DawaFinder | رادار الدواء';
+      }
+
+      // Save preference
+      try {
+        localStorage.setItem('dawafinder-lang', html.getAttribute('lang'));
+      } catch (e) {}
+    }
+
+    // Restore saved language preference
+    (function () {
+      try {
+        const saved = localStorage.getItem('dawafinder-lang');
+        if (saved && saved !== document.documentElement.getAttribute('lang')) {
+          // Trigger the toggle once to apply the saved language
+          toggleLang();
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+</body>
+</html>
